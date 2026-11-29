@@ -1,22 +1,67 @@
-# 👋 Hi there, I'm Nigel McTaw!
+# Nigel McTaw
 
-Welcome to my GitHub profile! I'm a tech enthusiast with a passion for web development, problem-solving, and creative design. After spending 8 years as a Senior Advisor at Apple, I'm now focused on building web applications and exploring new technologies.
+### Technical Support Specialist | Software Developer | Technology Entrepreneur
 
-## 🔧 Skills
-- **Languages**: HTML, CSS, JavaScript (Basics)
-- **Tools**: Git, GitHub, VS Code
-- **Interests**: Home improvement, creative problem-solving, tech exploration
+## Professional Overview
 
-## 🚀 Projects
-Here are some of the projects I'm currently working on:
+Technology professional with eight years of experience as a Senior Advisor at Apple, specializing in advanced technical troubleshooting, software support, technical escalations, and customer experience.
 
-- [**Registration Form Practice**](https://github.com/nigelmctaw/registration-form): A responsive registration form to practice form layout and validation.
-- [**Home Improvement App Concept**](https://github.com/nigelmctaw/home-improvement-app): Conceptual app designed to help users manage home renovation projects.
+Experienced in developing and managing web and mobile applications, integrating third-party APIs, payment systems, and AI-powered technologies.
 
-## 📫 Contact Me
-- **Email**: [nigelmctaw@execs.com](mailto:nigelmctaw@execs.com)
-- **LinkedIn**: [linkedin.com/in/nigelmctaw](https://www.linkedin.com/in/nigelmctaw)
+## Technical Expertise
 
-## ⚡ Fun Fact
-I love creating new projects, learning about home improvement technologies, and finding ways to merge tech into everyday life!
+| Category | Skills |
+|---|---|
+| Technical Support | Troubleshooting, diagnostics, issue resolution, technical escalations |
+| Programming | Python, JavaScript, HTML, CSS, SQL, Go, C++ |
+| Development | React, Angular, Node.js, Ruby on Rails |
+| Database | PostgreSQL, SQL |
+| Integrations | REST APIs, Stripe, AI services |
+| Tools | Git, GitHub, VS Code, Replit |
 
+## Featured Projects
+
+### BragDrive
+Transportation technology platform designed to connect independent drivers and passengers.
+
+- Ride marketplace and on-demand ride requests
+- Payment processing integrations
+- Web and mobile application development
+- Real-time communication and safety features
+
+**Website:** [bragdrive.com](https://bragdrive.com)
+
+### BULLYIQ
+AI-powered educational technology platform designed to support digital learning.
+
+- AI-powered tutoring
+- User authentication and account management
+- Payment and subscription integrations
+- Web and mobile application development
+
+**Website:** [bullyiq.com](https://bullyiq.com)
+
+## Professional Experience
+
+**Apple — Senior Advisor**
+
+Eight years of experience providing technical support, investigating complex technical issues, resolving customer concerns, and delivering customer-focused technology solutions.
+
+## Professional Interests
+
+- Technical Support and Customer Success
+- Software Engineering
+- Artificial Intelligence and Automation
+- Cloud Technologies
+- Application Development
+- Systems Integration
+
+## Career Opportunities
+
+Open to remote opportunities in technical support, software support, application support, IT operations, and technology development.
+
+**Location:** Atlanta Metropolitan Area, Georgia
+
+---
+
+*Combining technical expertise, analytical problem-solving, and customer-focused innovation.*
